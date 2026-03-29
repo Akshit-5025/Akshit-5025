@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Akshit Bhardwaj 👋
 
-<!--
-**Akshit-5025/Akshit-5025** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 **Branch:** Aerospace Engineering  
+📍 **University:** VIT Bhopal University  
+📅 **Year:** 1st Year  
+---
+### ✨ About Me
+I’m an aspiring aerospace engineer passionate about CAD design, simulation, and building real-world tech solutions.
+---
+### 🎯 What I Want to Learn
+I aim to master aerospace design, computational tools, and integrate AI with engineering to create impactful and innovative systems.
+---
+### 🛠️ Skills (Growing 🚀)
+- CATIA V5 (CAD Design)
+- Python (Basics)
+- MySQL & Tkinter (Projects)
+---
+### 🚀 Current Focus
+- Learning core aerospace concepts  
+- Building projects & simulations  
+- Growing **Syntara Aerospace**
+---
+### 📫 Connect with Me
+- LinkedIn: https://www.linkedin.com/in/bhardwajakshit/
+- Email: lettertoakshit@gmail.com
